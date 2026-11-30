@@ -384,7 +384,8 @@
   /* ---------- Contrast fixes ---------- */
   .btn--amber:hover{background:#ffb829;border-color:#ffb829;color:var(--ink)}
   #statement{background:var(--ink)}
-  #statement .statement{color:var(--paper)}
+  #statement .statement{color:#f5f5f2 !important;opacity:1 !important}
+  #statement .statement-by{color:#f5a300 !important}
   .step .s-n{color:#9da1a7}
   .on-dark .sheet,.on-dark .statement-by,#values .val .n,#contact .contact-info .row .k{color:var(--amber)}
   .quote::before{opacity:.8;color:var(--amber-deep)}
@@ -1322,7 +1323,7 @@ function init(){
 </section>
 
 <!-- ============ STATEMENT ============ -->
-<section id="statement" class="on-dark">
+<section id="statement" class="on-dark" style="background:#14161a;color:#f5f5f2">
   <div class="wrap">
     <blockquote class="statement">
       We treat every job — a family home, a commercial block, a paved yard, a secured boundary — as work that has to stand for decades. That standard doesn't move.
